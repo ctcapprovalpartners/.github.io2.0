@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear to Close Approval Partners | Guaranteed Mortgage Approval</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0a0f1c',
+                            blue: '#1e40af',
+                            lightBlue: '#3b82f6',
+                            gold: '#fbbf24',
+                        }
+                    },
+                    boxShadow: {
+                        'glow-blue': '0 0 20px rgba(59, 130, 246, 0.5)',
+                        'glow-gold': '0 0 20px rgba(251, 191, 36, 0.5)',
+                        'glow-blue-strong': '0 0 30px rgba(59, 130, 246, 0.8)',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 3s infinite',
+                        'pulse-glow': 'pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'blob': 'blob 7s infinite',
+                        'shine': 'shine 3s infinite linear',
+                        'morph': 'morph 4s ease-in-out infinite',
+                        'icon-breathe': 'icon-breathe 4s ease-in-out infinite',
+                        'icon-tilt': 'icon-tilt 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: 1, transform: 'scale(1)' },
+                            '50%': { opacity: .8, transform: 'scale(1.05)' },
+                        },
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        shine: {
+                            '0%': { left: '-100%' },
+                            '20%': { left: '100%' },
+                            '100%': { left: '100%' }
+                        },
+                        morph: {
+                            '0%, 100%': { borderRadius: '60% 40% 30% 70% / 60% 30% 70% 40%' },
+                            '50%': { borderRadius: '30% 70% 70% 30% / 30% 60% 40% 70%' }
+                        },
+                        'icon-breathe': {
+                            '0%, 100%': { transform: 'scale(1)' },
+                            '50%': { transform: 'scale(1.1)' },
+                        },
+                        'icon-tilt': {
+                            '0%, 100%': { transform: 'rotate(0deg)' },
+                            '25%': { transform: 'rotate(8deg)' },
+                            '75%': { transform: 'rotate(-8deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .animation-delay-2000 { animation-delay: 2s; }
+        .animation-delay-4000 { animation-delay: 4s; }
+
+        body {
+            background-color: #0a0f1c;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .glass-darker {
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hero Background Overlay */
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(10, 15, 28, 0.6), rgba(10, 15, 28, 1)), url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Footer Background Overlay */
+        .footer-bg {
+            background-image: linear-gradient(to top, rgba(10, 15, 28, 1), rgba(10, 15, 28, 0.8)), url('https://images.unsplash.com/photo-1477959858617-679af054b028?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Glowing Text Utilities */
+        .text-glow {
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+        .text-glow-blue {
+            text-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+        }
+        
+        /* Custom Range Slider */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #3b82f6;
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.8);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 2px;
+        }
+
+        /* Custom Scrollbar for Portal */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050812; }
+        ::-webkit-scrollbar-thumb { background: #1e40af; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #3b82f6; }
+
+        /* Toggle Switch CSS */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #3b82f6;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-lightBlue selection:text-white flex flex-col min-h-screen">
+
+    <div id="landing-view" class="block transition-opacity duration-500 flex-1">
+        <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+            <div class="glass-darker mx-auto max-w-7xl mt-4 rounded-2xl px-6 py-4 flex items-center justify-between border-b border-white/10 shadow-lg">
+                <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-shield-halved text-brand-lightBlue text-2xl drop-shadow-[0_0_10px_rgba(59,130,246,0.8)]"></i>
+                    <span class="text-xl font-bold tracking-tight text-white">Clear to Close <span class="text-brand-lightBlue">Approval Partners</span></span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                    <a href="#process" class="hover:text-white hover:text-glow transition-all">Our Process</a>
+                    <a href="#pricing" class="hover:text-white hover:text-glow transition-all">Pricing</a>
+                    <a href="#why-us" class="hover:text-white hover:text-glow transition-all">Why Escrow</a>
+                    <a href="#calculator" class="hover:text-white hover:text-glow transition-all">Potential Savings</a>
+                    <a href="#testimonials" class="hover:text-white hover:text-glow transition-all">Testimonials</a>
+                </div>
+
+                <div class="hidden md:block">
+                    <button onclick="app.navigateTo('auth')" class="bg-transparent border border-brand-lightBlue text-brand-lightBlue hover:bg-brand-lightBlue hover:text-white px-8 py-2 rounded-full font-bold transition-all duration-500 hover:-translate-y-1 hover:scale-[1.02] shadow-glow-blue hover:shadow-glow-blue-strong text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-user-lock"></i> Click Here to Register
+                    </button>
+                </div>
+
+                <button class="md:hidden text-white focus:outline-none" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div class="md:hidden hidden glass-darker mx-4 mt-2 rounded-xl p-4 flex flex-col gap-4 text-center absolute w-[calc(100%-2rem)]" id="mobile-menu">
+                <a href="#process" class="text-gray-300 hover:text-white">Our Process</a>
+                <a href="#pricing" class="text-gray-300 hover:text-white">Pricing</a>
+                <a href="#why-us" class="text-gray-300 hover:text-white">Why Escrow</a>
+                <a href="#calculator" class="text-gray-300 hover:text-white">Potential Savings</a>
+                <a href="#testimonials" class="text-gray-300 hover:text-white">Testimonials</a>
+                <button onclick="app.navigateTo('auth')" class="bg-brand-lightBlue text-white px-6 py-2 rounded-full font-semibold mt-2 shadow-glow-blue flex justify-center items-center gap-2"><i class="fa-solid fa-user-lock"></i> Click Here to Register</button>
+            </div>
+        </nav>
+
+        <section class="hero-bg min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-dark/50 to-brand-dark z-0"></div>
+            <div class="absolute top-20 left-10 w-72 h-72 bg-brand-blue rounded-full mix-blend-screen filter blur-[80px] opacity-40 animate-blob z-0"></div>
+            <div class="absolute top-40 right-20 w-72 h-72 bg-brand-lightBlue rounded-full mix-blend-screen filter blur-[80px] opacity-30 animate-blob animation-delay-2000 z-0"></div>
+            <div class="absolute -bottom-10 left-1/2 w-96 h-96 bg-purple-600 rounded-full mix-blend-screen filter blur-[100px] opacity-30 animate-blob animation-delay-4000 z-0"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+                <div class="inline-block mb-4 px-4 py-1 rounded-full glass text-brand-gold text-sm font-semibold tracking-wider shadow-glow-gold animate-float" data-aos="fade-down" data-aos-duration="1000">
+                    <i class="fa-solid fa-star mr-2"></i> Guaranteed Results
+                </div>
+                <h1 id="cms-hero-headline" class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 text-white text-glow" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+                    Get Approved for Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-lightBlue to-cyan-300 drop-shadow-[0_0_15px_rgba(59,130,246,0.5)]">Dream Purchase</span>,<br> Guaranteed Or You Pay Nothing.
+                </h1>
+                <p id="cms-hero-sub" class="text-lg md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto font-light leading-relaxed" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+                    We specialize in turning mortgage denials <span class="inline-block whitespace-nowrap"><span id="type-target" class="text-brand-lightBlue font-semibold">into approvals.</span><span class="animate-pulse text-brand-lightBlue">|</span></span><br class="hidden md:block"> All through a secure 'pay-on-success' framework that keeps your investment safe.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+                    <button onclick="app.navigateTo('auth')" class="relative overflow-hidden group bg-gradient-to-r from-brand-blue to-brand-lightBlue text-white px-10 py-4 rounded-full font-bold text-lg transition-all duration-500 hover:-translate-y-1 hover:scale-[1.02] shadow-glow-blue hover:shadow-[0_15px_30px_rgba(59,130,246,0.6)] animate-pulse-glow">
+                        <span class="relative z-10">Click Here to Register</span>
+                        <div class="absolute top-0 -inset-full h-full w-1/2 z-5 block transform -skew-x-12 bg-gradient-to-r from-transparent via-white/30 to-transparent group-hover:animate-shine"></div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brand-dark relative" id="problem">
+            <div class="max-w-4xl mx-auto px-6 text-center" data-aos="zoom-in" data-aos-duration="800">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Every Year, <span class="text-brand-lightBlue">Millions are Denied</span> Their Dream Home.</h2>
+                <p class="text-xl text-gray-400 font-light leading-relaxed">
+                    Don’t be a statistic. In today’s market, even great applicants get turned away due to hidden credit obstacles, low FICO scores, or a lack of trade lines. <span class="text-white font-semibold text-glow-blue">This is where we step in.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brand-dark relative overflow-hidden" id="process">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-blue/20 rounded-full blur-[120px] pointer-events-none animate-pulse"></div>
+
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-lightBlue to-purple-400">Proven Process</span></h2>
+                    <p class="text-gray-400">A completely transparent, step-by-step path to your new home.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 relative">
+                    <div class="hidden md:block absolute top-1/2 left-10 right-10 h-0.5 bg-gradient-to-r from-brand-lightBlue/10 via-brand-lightBlue/50 to-brand-lightBlue/10 -translate-y-1/2 z-0" data-aos="fade-in" data-aos-delay="400" data-aos-duration="1500"></div>
+
+                    <div class="glass rounded-2xl p-8 relative z-10 hover:-translate-y-2 transition-transform duration-300" data-aos="fade-right" data-aos-delay="100">
+                        <div class="relative w-20 h-20 mx-auto md:mx-0 mb-6">
+                            <div class="absolute inset-0 border-2 border-dashed border-brand-lightBlue/40 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                            <div class="absolute inset-1 rounded-full bg-brand-dark border border-brand-lightBlue/30 flex items-center justify-center shadow-glow-blue animate-float">
+                                <i class="fa-solid fa-magnifying-glass-chart text-2xl text-brand-lightBlue"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-white text-center md:text-left">1. The Digital Credit Audit</h3>
+                        <p class="text-gray-400 text-center md:text-left">Our back office team performs a rapid, exhaustive analysis to expose every roadblock standing between you and approval.</p>
+                    </div>
+
+                    <div class="glass rounded-2xl p-8 relative z-10 hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="relative w-20 h-20 mx-auto md:mx-0 mb-6">
+                            <div class="absolute inset-0 border-2 border-dashed border-brand-gold/40 rounded-full animate-[spin_12s_linear_infinite_reverse]"></div>
+                            <div class="absolute inset-1 rounded-full bg-brand-dark border border-brand-gold/30 flex items-center justify-center shadow-glow-gold animate-float-delayed">
+                                <i class="fa-solid fa-vault text-2xl text-brand-gold animate-icon-breathe"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-white text-center md:text-left">2. The Escrow Guarantee</h3>
+                        <p class="text-gray-400 text-center md:text-left">We craft your personalized approval plan. Your service fee is placed in a secure Escrow account. You retain control. We only get paid when you are successful.</p>
+                    </div>
+
+                    <div class="glass rounded-2xl p-8 relative z-10 hover:-translate-y-2 transition-transform duration-300" data-aos="fade-left" data-aos-delay="300">
+                        <div class="relative w-20 h-20 mx-auto md:mx-0 mb-6">
+                            <div class="absolute inset-0 border-2 border-dashed border-green-400/40 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                            <div class="absolute inset-1 rounded-full bg-brand-dark border border-green-400/30 flex items-center justify-center shadow-[0_0_20px_rgba(74,222,128,0.5)] animate-float">
+                                <i class="fa-solid fa-key text-2xl text-green-400 animate-icon-tilt"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-white text-center md:text-left">3. The Guaranteed 'Yes'</h3>
+                        <p class="text-gray-400 text-center md:text-left">We execute the plan to perfection, removing liabilities and adding necessary strength to meet lender requirements. We get you the approval, and you close on your new home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brand-dark relative border-t border-white/5" id="pricing">
+            <div class="absolute inset-0 bg-gradient-to-b from-[#050812] to-transparent opacity-50 pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-6 relative z-10 lg:flex items-start gap-16">
+                
+                <div class="lg:w-5/12 lg:sticky top-32 mb-16 lg:mb-0" data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Pricing & <span class="text-brand-gold text-glow">Escrow Protection</span></h2>
+                    <p class="text-xl text-gray-400 font-medium mb-8">Straightforward pricing. Protected by escrow. Built around results.</p>
+                    
+                    <div class="glass-darker rounded-2xl p-8 border border-brand-lightBlue/20 shadow-glow-blue relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-brand-lightBlue/5 to-transparent pointer-events-none"></div>
+                        <p class="text-gray-300 mb-5 leading-relaxed text-lg">
+                            Your initial credit audit is completely free. If you decide to move forward with Clear to Close Approval Partners, the total program fee is <strong class="text-white font-bold text-xl">$2,999</strong>.
+                        </p>
+                        <p class="text-gray-300 mb-5 leading-relaxed">
+                            To begin, there is a <strong class="text-white font-bold">$99 processing fee</strong>. This covers onboarding, file setup, and the initial review required to launch your program.
+                        </p>
+                        <p class="text-gray-300 mb-5 leading-relaxed">
+                            The remaining <strong class="text-brand-gold font-bold">$2,900 is placed in secure escrow</strong>, where it stays protected while we work on your file. Those funds are not released to us up front. They are released only when the agreed upon work is completed and the approval outcome defined for your file has been achieved.
+                        </p>
+                        <p class="text-gray-300 mb-5 leading-relaxed">
+                            If that outcome is not achieved within the agreed time frame, your entire <strong class="text-brand-lightBlue font-bold">$2,999 investment is refunded in full</strong>.
+                        </p>
+                        <div class="mt-6 p-4 rounded-xl bg-brand-lightBlue/10 border border-brand-lightBlue/30">
+                            <p class="text-white leading-relaxed font-semibold italic text-sm text-center">
+                                "You are moving forward with a process built around transparency, accountability, and a clear performance standard."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-7/12 flex flex-col gap-6 pt-4">
+                    <h3 class="text-2xl font-bold text-white mb-2 px-2" data-aos="fade-up">Pricing Breakdown</h3>
+                    
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="glass rounded-xl p-8 border border-white/10 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] hover:border-brand-lightBlue/50 transition-all duration-500 text-center" data-aos="fade-up" data-aos-delay="100">
+                            <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mb-6 mx-auto">
+                                <i class="fa-solid fa-clipboard-check text-2xl text-brand-lightBlue"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-3">Free Credit Audit</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">No cost to begin.<br>No obligation to enroll.</p>
+                        </div>
+                        
+                        <div class="glass rounded-xl p-8 border border-white/10 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-[0_10px_30px_rgba(255,255,255,0.05)] hover:border-gray-400/50 transition-all duration-500 text-center" data-aos="fade-up" data-aos-delay="200">
+                            <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mb-6 mx-auto">
+                                <i class="fa-solid fa-file-invoice-dollar text-2xl text-gray-300"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-3">$99 Processing Fee</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">Due at sign-up.<br>Fully refundable.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="glass rounded-xl p-8 border border-brand-gold/30 shadow-[0_0_20px_rgba(251,191,36,0.1)] hover:-translate-y-1 hover:scale-[1.02] hover:border-brand-gold hover:shadow-[0_15px_40px_rgba(251,191,36,0.3)] transition-all duration-500 text-center relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                        <div class="absolute inset-0 bg-gradient-to-br from-brand-gold/5 to-transparent pointer-events-none"></div>
+                        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center">
+                            <div class="absolute inset-0 bg-brand-gold/30 animate-morph mix-blend-screen filter blur-[8px]"></div>
+                            <div class="w-16 h-16 rounded-full bg-brand-gold/10 flex items-center justify-center shadow-glow-gold relative z-10 animate-pulse-glow">
+                                <i class="fa-solid fa-lock text-2xl text-brand-gold animate-icon-tilt"></i>
+                            </div>
+                        </div>
+                        <h4 class="text-2xl font-bold text-white mb-3 relative z-10">$2,900 Held in Secure Escrow</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed relative z-10 max-w-sm mx-auto">Protected while we work on your file. Funds are not released to us up front.</p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="glass rounded-xl p-8 border border-white/10 hover:-translate-y-1 hover:scale-[1.02] hover:border-green-400/50 hover:shadow-[0_10px_30px_rgba(74,222,128,0.15)] transition-all duration-500 text-center" data-aos="fade-up" data-aos-delay="400">
+                            <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mb-6 mx-auto">
+                                <i class="fa-solid fa-check-double text-2xl text-green-400 animate-icon-breathe"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-3">Released Only on Success</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">Funds release only after agreed upon outcomes are achieved.</p>
+                        </div>
+                        
+                        <div class="glass rounded-xl p-8 border border-white/10 hover:-translate-y-1 hover:scale-[1.02] hover:border-brand-lightBlue/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-500 text-center" data-aos="fade-up" data-aos-delay="500">
+                            <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mb-6 mx-auto">
+                                <i class="fa-solid fa-shield-halved text-2xl text-brand-lightBlue animate-icon-breathe"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-3">Full Refund Protection</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">If the required outcome is not achieved, your $2,999 is returned in full.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-[#050812] relative border-t border-b border-white/5" id="calculator">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16" data-aos="zoom-in">
+                    <h2 class="text-4xl md:text-5xl font-bold text-glow-blue mb-4">Calculate Your ROI</h2>
+                    <p class="text-gray-400">See the massive financial difference a perfect credit profile creates.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right" data-aos-duration="1000">
+                        <h3 class="text-3xl font-bold mb-4">Even If You Are <span class="text-brand-lightBlue">Approved Right Now...</span></h3>
+                        <p class="text-gray-300 mb-8 leading-relaxed">
+                            A weak credit profile forces you into predatory interest rates, costing you a fortune over 30 years. Look at the true cost of a <strong class="text-brand-gold">$500,000 loan</strong>:
+                        </p>
+
+                        <div class="glass rounded-xl overflow-hidden border border-brand-gold/20 shadow-glow-gold relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-brand-gold/5 to-transparent pointer-events-none"></div>
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-white/5 border-b border-white/10">
+                                        <th class="p-4 font-semibold text-gray-300">Interest Rate</th>
+                                        <th class="p-4 font-semibold text-gray-300">Monthly Payment</th>
+                                        <th class="p-4 font-semibold text-brand-gold">Total Cost of Loan</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-white/5">
+                                    <tr class="hover:bg-white/5 transition-colors" data-aos="fade-right" data-aos-delay="200">
+                                        <td class="p-4 font-bold text-green-400 text-lg">6%</td>
+                                        <td class="p-4 text-gray-300">$2,998</td>
+                                        <td class="p-4 font-bold text-white">$1.08 Million</td>
+                                    </tr>
+                                    <tr class="hover:bg-white/5 transition-colors" data-aos="fade-right" data-aos-delay="300">
+                                        <td class="p-4 font-bold text-yellow-400 text-lg">7%</td>
+                                        <td class="p-4 text-gray-300">$3,326</td>
+                                        <td class="p-4 font-bold text-white">$1.19 Million</td>
+                                    </tr>
+                                    <tr class="hover:bg-white/5 transition-colors" data-aos="fade-right" data-aos-delay="400">
+                                        <td class="p-4 font-bold text-red-400 text-lg">8%</td>
+                                        <td class="p-4 text-gray-300">$3,669</td>
+                                        <td class="p-4 font-bold text-white">$1.32 Million</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="mt-6 text-sm text-gray-500 italic">*Principal and interest only. A 2% rate drop can save you over $240,000.</p>
+                    </div>
+
+                    <div class="glass rounded-2xl p-8 relative border border-brand-lightBlue/30 shadow-[0_0_30px_rgba(59,130,246,0.15)]" data-aos="fade-left" data-aos-duration="1000">
+                        <h3 class="text-2xl font-bold mb-2">Calculate Your Potential Savings</h3>
+                        <p class="text-gray-400 text-sm mb-8">Use the tool below to see how a better rate transforms your future.</p>
+
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <label class="text-sm text-gray-300 font-medium">Loan Amount</label>
+                                    <span class="text-brand-lightBlue font-bold" id="loan-amount-display">$500,000</span>
+                                </div>
+                                <input type="range" id="loan-amount" min="100000" max="1500000" step="10000" value="500000">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <label class="text-sm text-gray-300 font-medium">Interest Rate (%)</label>
+                                    <span class="text-brand-gold font-bold" id="interest-rate-display">7.0%</span>
+                                </div>
+                                <input type="range" id="interest-rate" min="3.0" max="10.0" step="0.1" value="7.0">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <label class="text-sm text-gray-300 font-medium">Loan Term (Years)</label>
+                                    <span class="text-white font-bold" id="loan-term-display">30 Years</span>
+                                </div>
+                                <input type="range" id="loan-term" min="15" max="30" step="15" value="30">
+                            </div>
+
+                            <div class="mt-8 bg-brand-dark/80 rounded-xl p-6 border border-white/5">
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <p class="text-xs text-gray-400 mb-1">Est. Monthly Payment</p>
+                                        <p class="text-2xl font-bold text-white" id="monthly-payment-result">$3,326</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-400 mb-1">Total Interest Paid</p>
+                                        <p class="text-xl font-bold text-red-400" id="total-interest-result">$697,543</p>
+                                    </div>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-white/10">
+                                    <p class="text-xs text-gray-400 mb-1">Total Cost of Loan</p>
+                                    <p class="text-3xl font-black text-brand-gold drop-shadow-[0_0_8px_rgba(251,191,36,0.5)]" id="total-cost-result">$1,197,543</p>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center pt-2">
+                                <p class="text-xs text-brand-lightBlue italic"><i class="fa-solid fa-bolt mr-1"></i> Interactive model powered by custom logic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brand-dark relative" id="testimonials">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Real Stories. <span class="text-brand-gold text-glow">Proven Approvals.</span></h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="glass rounded-xl p-6 border border-brand-gold/20 hover:border-brand-gold/50 transition-colors" data-aos="zoom-in-up" data-aos-delay="100">
+                        <div class="flex text-brand-gold text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 italic mb-6">"They made my dream a reality when I thought it was impossible."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-brand-blue to-brand-lightBlue flex items-center justify-center font-bold">MB</div>
+                            <div>
+                                <p class="font-semibold text-white">Melissa B.</p>
+                                <p class="text-xs text-gray-500">Homeowner</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass rounded-xl p-6 border border-brand-gold/20 hover:border-brand-gold/50 transition-colors" data-aos="zoom-in-up" data-aos-delay="200">
+                        <div class="flex text-brand-gold text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-gray-300 italic mb-6">"Fast approval and a better deal—best decision I made."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-purple-500 to-pink-500 flex items-center justify-center font-bold">BR</div>
+                            <div><p class="font-semibold text-white">Brian R.</p><p class="text-xs text-gray-500">Homeowner</p></div>
+                        </div>
+                    </div>
+                    <div class="glass rounded-xl p-6 border border-brand-gold/20 hover:border-brand-gold/50 transition-colors" data-aos="zoom-in-up" data-aos-delay="300">
+                        <div class="flex text-brand-gold text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-gray-300 italic mb-6">"From denied to homeowner—these folks made it happen."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-green-400 to-teal-500 flex items-center justify-center font-bold">JC</div>
+                            <div><p class="font-semibold text-white">John C.</p><p class="text-xs text-gray-500">Homeowner</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-[#070b14] border-t border-white/5" id="why-us">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-3 gap-10">
+                    <div class="flex items-start gap-4" data-aos="fade-right" data-aos-delay="100">
+                        <i class="fa-solid fa-circle-check text-2xl text-green-400 mt-1 shadow-glow-blue animate-pulse"></i>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Zero Risk</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">Our proprietary Escrow model ensures you pay only for results, never promises.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fa-solid fa-circle-check text-2xl text-green-400 mt-1 shadow-glow-blue animate-pulse"></i>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Lender-Aligned Expertise</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">We understand exactly what lenders need, and we deliver it with precision.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4" data-aos="fade-left" data-aos-delay="300">
+                        <i class="fa-solid fa-circle-check text-2xl text-green-400 mt-1 shadow-glow-blue animate-pulse"></i>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Complete Transparency</h4>
+                            <p class="text-gray-400 text-sm leading-relaxed">Track your progress in real time within your secure digital portal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer-bg py-32 relative text-center" id="cta">
+            <div class="absolute inset-0 bg-brand-dark/70 backdrop-blur-sm"></div>
+            <div class="relative z-10 max-w-3xl mx-auto px-6" data-aos="zoom-in" data-aos-duration="1000">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 text-white text-glow">Ready to Turn Your Vision into Reality?</h2>
+                <p class="text-xl text-gray-300 mb-10">Book your consultation today. Your secure future is waiting.</p>
+                <button onclick="app.navigateTo('auth')" class="relative overflow-hidden group inline-block bg-gradient-to-r from-brand-gold to-yellow-600 text-brand-dark px-12 py-5 rounded-full font-extrabold text-xl transition-all duration-500 hover:scale-[1.02] shadow-glow-gold animate-pulse-glow">
+                    <span class="relative z-10">Click Here to Register</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="py-10 bg-[#020408] border-t border-white/5 relative z-10" id="legal">
+            <div class="max-w-7xl mx-auto px-6">
+                <details class="group">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none text-gray-500 hover:text-gray-300 transition-colors">
+                        <span class="text-xs uppercase tracking-widest font-bold"><i class="fa-solid fa-scale-balanced mr-2"></i> Terms of Service & Legal Disclosure</span>
+                        <span class="transition group-open:rotate-180 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="text-gray-500 text-xs leading-relaxed mt-8 grid md:grid-cols-2 gap-x-12 gap-y-6 pt-6 border-t border-white/5">
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">Scope of Service & Performance</h5>
+                            <p>Clear to Close Approval Partners’ sole responsibility is the achievement of the agreed-upon credit result or approval threshold one time. "Success" is defined as the moment the client reaches this target status within the contractual timeframe.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">Satisfaction & Refund Policy</h5>
+                            <p>If the company is unable to perform and achieve the agreed-upon results within the contractual timeframe, provided the client has maintained compliance with all guidelines, the client is entitled to a full refund of all associated fees held in escrow.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">Limited Power of Attorney</h5>
+                            <p>By engaging in our services, the client grants a Limited Power of Attorney to Clear to Close Approval Partners to act on their behalf strictly for the specific purpose of credit optimization, including adding or removing lines of credit as legally permitted.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">Client Conduct & Forfeiture</h5>
+                            <p>Clients must strictly follow professional advice during the escrow period. Taking unauthorized actions (e.g., opening new debt, missing current payments, or ignoring consultant guidance) that negatively impact the file will result in immediate forfeiture of the refund guarantee.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">No Maintenance Guarantee</h5>
+                            <p>We are not responsible for maintaining the client’s credit score or profile after the initial successful result is achieved. Any fluctuations due to client actions or time elapsed after the service completion are the sole responsibility of the client.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-gray-300 font-bold mb-1">Document Accuracy</h5>
+                            <p>The client is solely responsible for the truthfulness and accuracy of the information provided to our team. Any failure to disclose relevant financial history (such as hidden judgments, liens, or bankruptcies) invalidates the performance guarantee.</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <footer class="bg-black py-8 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="text-gray-400 text-sm text-center md:text-left">
+                    <p>Contact: 840-228-4050</p>
+                </div>
+                <div class="text-gray-500 text-sm">
+                    &copy; 2026 Clear to Close Approval Partners. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="ai-chatbot" class="fixed bottom-6 right-6 z-50 flex flex-col items-end hidden md:flex">
+        <div id="ai-chat-window" class="w-80 bg-[#050812] border border-white/10 rounded-2xl shadow-2xl mb-4 overflow-hidden hidden flex-col transition-all">
+            <div class="bg-gradient-to-r from-brand-blue to-brand-lightBlue p-4 text-white flex justify-between items-center">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-robot"></i>
+                    <span class="font-bold text-sm">Approval AI Assistant</span>
+                </div>
+                <button onclick="app.toggleChat()" class="text-white hover:text-gray-200"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="ai-chat-messages" class="p-4 h-64 overflow-y-auto space-y-4 bg-black/50 text-sm">
+                <div class="bg-white/10 border border-white/5 rounded-xl rounded-tl-none p-3 text-gray-200 inline-block">
+                    Hello! I am the Clear to Close AI Assistant. I can answer questions directly from our secure Knowledge Base. How can I help you today?
+                </div>
+            </div>
+            <div class="p-3 bg-[#0a0f1c] border-t border-white/10 flex gap-2">
+                <input type="text" id="ai-chat-input" placeholder="Ask a question..." class="w-full bg-black/50 border border-white/10 rounded px-3 py-2 text-sm focus:border-brand-lightBlue outline-none text-white">
+                <button onclick="app.sendChatMessage()" class="bg-brand-lightBlue text-white px-3 py-2 rounded hover:bg-blue-600 transition"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button id="ai-chat-btn" onclick="app.toggleChat()" class="w-14 h-14 bg-gradient-to-r from-brand-blue to-brand-lightBlue rounded-full shadow-glow-blue flex items-center justify-center text-white text-2xl hover:scale-110 transition-transform">
+            <i class="fa-solid fa-message"></i>
+        </button>
+    </div>
+
+    <div id="portal-view" class="hidden h-screen bg-[#050812] text-white flex transition-opacity duration-500 overflow-hidden w-full">
+        
+        <aside id="portal-sidebar" class="w-64 bg-[#0a0f1c] border-r border-white/10 hidden md:flex flex-col shrink-0">
+            <div class="p-6 border-b border-white/10 flex items-center gap-2 cursor-pointer" onclick="app.navigateTo('landing')">
+                <i class="fa-solid fa-shield-halved text-brand-lightBlue text-xl"></i>
+                <span class="text-sm font-bold tracking-tight">Clear to Close</span>
+            </div>
+            <nav id="portal-nav-menu" class="flex-1 p-4 space-y-2 overflow-y-auto"></nav>
+            <div class="p-4 border-t border-white/10 bg-black/20">
+                <div class="flex items-center gap-3 px-2 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-[#1e40af] to-[#3b82f6] flex items-center justify-center text-white font-bold shadow-glow-blue">
+                        <span id="portal-avatar-initial"></span>
+                    </div>
+                    <div class="overflow-hidden">
+                        <p id="portal-user-name" class="text-sm font-bold text-white truncate"></p>
+                        <p id="portal-user-role" class="text-xs text-[#fbbf24] uppercase tracking-wider"></p>
+                    </div>
+                </div>
+                <button onclick="app.logout()" class="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-red-500/30 text-red-400 hover:bg-red-500/10 transition-colors text-sm font-medium">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out
+                </button>
+            </div>
+        </aside>
+
+        <div class="flex-1 flex flex-col h-full overflow-hidden w-full">
+            <header id="portal-mobile-header" class="md:hidden border-b border-white/10 bg-[#0a0f1c] px-6 py-4 flex justify-between items-center shrink-0">
+                <div class="flex items-center gap-2 cursor-pointer" onclick="app.navigateTo('landing')">
+                    <i class="fa-solid fa-shield-halved text-brand-lightBlue text-xl"></i>
+                    <span class="text-lg font-bold tracking-tight">Clear to Close</span>
+                </div>
+                <button onclick="app.logout()" id="mobile-logout-btn" class="hidden text-gray-400 hover:text-red-400 text-sm">Sign Out</button>
+            </header>
+            <main id="portal-content" class="flex-1 overflow-y-auto p-6 md:p-10 relative w-full"></main>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    
+    <script>
+        // Landing Page Init
+        AOS.init({ once: true, offset: 100, duration: 800 });
+
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) { navbar.classList.add('py-2'); navbar.classList.remove('py-4'); } 
+            else { navbar.classList.add('py-4'); navbar.classList.remove('py-2'); }
+        });
+
+        // Interactive Mortgage Calculator
+        function formatCurrency(num) { return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(num); }
+        function calculateMortgage() {
+            const p = parseFloat(document.getElementById('loan-amount').value);
+            const r = parseFloat(document.getElementById('interest-rate').value);
+            const y = parseInt(document.getElementById('loan-term').value);
+
+            document.getElementById('loan-amount-display').innerText = formatCurrency(p);
+            document.getElementById('interest-rate-display').innerText = r.toFixed(1) + '%';
+            document.getElementById('loan-term-display').innerText = y + ' Years';
+
+            const mr = (r / 100) / 12;
+            const pmts = y * 12;
+            let mp = (r > 0) ? p * (mr * Math.pow(1 + mr, pmts)) / (Math.pow(1 + mr, pmts) - 1) : p / pmts;
+            const tc = mp * pmts;
+
+            const resDiv = document.getElementById('total-cost-result');
+            resDiv.classList.remove('scale-110', 'text-white');
+            void resDiv.offsetWidth; 
+            resDiv.classList.add('scale-110', 'text-white', 'transition-all', 'duration-300');
+            setTimeout(() => resDiv.classList.remove('scale-110', 'text-white'), 300);
+
+            document.getElementById('monthly-payment-result').innerText = formatCurrency(mp);
+            document.getElementById('total-interest-result').innerText = formatCurrency(tc - p);
+            resDiv.innerText = formatCurrency(tc);
+        }
+        ['loan-amount', 'interest-rate', 'loan-term'].forEach(id => document.getElementById(id).addEventListener('input', calculateMortgage));
+        calculateMortgage();
+
+        // GSAP Typewriter Effect
+        if (typeof gsap !== 'undefined') {
+            gsap.registerPlugin(TextPlugin);
+            const t = document.getElementById("type-target");
+            if (t) {
+                let tl = gsap.timeline({repeat: -1});
+                ["into approvals.", "into results.", "into ownership."].forEach(w => {
+                    tl.to(t, {duration: 1.5, text: w, ease: "none"}).to({}, {duration: 2.5}).to(t, {duration: 1.0, text: "", ease: "none"}).to({}, {duration: 0.5}); 
+                });
+            }
+        }
+
+        // SPA & CRM Logic
+        const app = {
+            state: {
+                view: 'landing', activeTab: 'dashboard', user: null, pendingDocs: [], registrationSuccess: null, authRegTab: 'client',
+                db: {
+                    affiliates: [{ id: 'a1', name: 'Sarah Broker' }],
+                    clients: [{ id: 'c1', name: 'Melissa B.', email: 'melissa@example.com', phone: '555-0102', affiliateId: 'a1', startScore: 580, targetScore: 640, timeframeDays: 30, startDate: new Date().toISOString(), progress: 0, milestones: [{ label: 'Requirement 1: Audit', done: false }, { label: 'Requirement 2: Escrow', done: false }, { label: 'Requirement 3: Approval', done: false }] }],
+                    leads: [
+                        { id: 'l1', type: 'client', name: 'John Doe', email: 'john@example.com', phone: '555-9001', status: 'New', timestamp: new Date(Date.now() - 25 * 3600000).toISOString() },
+                        { id: 'l2', type: 'affiliate', name: 'Marcus Realtor', email: 'marcus@broker.com', phone: '555-8888', status: 'Contacted', timestamp: new Date().toISOString() }
+                    ],
+                    documents: [],
+                    knowledgeBase: [{ id: 1, title: 'Approval_Matrix.pdf', size: '2.4 MB' }]
+                },
+                settings: { affiliateEmails: false, adminAlerts: false }
+            },
+
+            // RAG Chatbot
+            toggleChat() {
+                const w = document.getElementById('ai-chat-window');
+                const i = document.querySelector('#ai-chat-btn i');
+                w.classList.toggle('hidden'); w.classList.toggle('flex');
+                i.classList.toggle('fa-message'); i.classList.toggle('fa-xmark');
+            },
+            sendChatMessage() {
+                const inp = document.getElementById('ai-chat-input');
+                const box = document.getElementById('ai-chat-messages');
+                const userText = inp.value.trim();
+                if(!userText) return;
+                
+                box.innerHTML += `<div class="bg-brand-lightBlue/20 border border-brand-lightBlue/30 rounded-xl rounded-tr-none p-3 text-white inline-block self-end ml-auto float-right clear-both mb-4">${userText}</div>`;
+                inp.value = ''; box.scrollTop = box.scrollHeight;
+                
+                const lowerText = userText.toLowerCase();
+                let aiResponse = "I can help with that! Please click 'Click Here to Register' to access your secure portal, or call our team directly at 840-228-4050.";
+
+                if (lowerText.includes('price') || lowerText.includes('cost') || lowerText.includes('fee') || lowerText.includes('pay') || lowerText.includes('how much')) {
+                    aiResponse = "Our total program fee is $2,999. It starts with a free credit audit and a $99 processing fee. The remaining $2,900 is held in a secure escrow account and is only released when your approval outcome is achieved.";
+                } else if (lowerText.includes('escrow') || lowerText.includes('refund') || lowerText.includes('guarantee') || lowerText.includes('risk') || lowerText.includes('safe')) {
+                    aiResponse = "We operate on a zero-risk model. Your $2,900 is protected in escrow. If we do not achieve the agreed outcome within the timeframe, your entire $2,999 investment is refunded in full.";
+                } else if (lowerText.includes('process') || lowerText.includes('work') || lowerText.includes('steps') || lowerText.includes('how')) {
+                    aiResponse = "Our proven process has 3 steps: 1) The Digital Credit Audit, 2) The Escrow Guarantee (we craft your plan and secure funds), and 3) The Guaranteed 'Yes' (we execute the plan to get your approval).";
+                } else if (lowerText.includes('contact') || lowerText.includes('phone') || lowerText.includes('call') || lowerText.includes('number')) {
+                    aiResponse = "You can reach our team directly at 840-228-4050 or click the 'Click Here to Register' button to get started.";
+                } else if (lowerText.includes('hi') || lowerText.includes('hello')) {
+                    aiResponse = "Hello! I can answer questions about our pricing, the escrow guarantee, or our process based on the information on this page. What would you like to know?";
+                }
+
+                setTimeout(() => {
+                    box.innerHTML += `<div class="bg-white/10 border border-white/5 rounded-xl rounded-tl-none p-3 text-gray-200 inline-block clear-both mb-4"><i class="fa-solid fa-bolt text-brand-gold mr-1"></i> Based on page info: ${aiResponse}</div>`;
+                    box.scrollTop = box.scrollHeight;
+                }, 800);
+            },
+
+            // Core Nav
+            navigateTo(v) {
+                this.state.view = v;
+                document.getElementById('landing-view').classList.toggle('hidden', v !== 'landing');
+                document.getElementById('portal-view').classList.toggle('hidden', v === 'landing');
+                document.getElementById('ai-chatbot').classList.toggle('hidden', v !== 'landing');
+                if(v === 'landing') document.getElementById('ai-chatbot').classList.add('md:flex');
+                
+                if(v === 'auth') { document.getElementById('portal-sidebar').classList.remove('md:flex'); document.getElementById('mobile-logout-btn').classList.add('hidden'); this.renderAuth(); }
+                if(v === 'portal') { document.getElementById('portal-sidebar').classList.add('md:flex'); document.getElementById('mobile-logout-btn').classList.remove('hidden'); this.renderSidebar(); this.switchTab('dashboard'); }
+                window.scrollTo(0,0);
+            },
+            switchTab(t) { this.state.activeTab = t; this.renderSidebar(); this.renderPortalContent(); },
+            
+            // Auth
+            login(role) {
+                if (role === 'admin') this.state.user = { role: 'admin', data: { name: 'Super Admin' } };
+                if (role === 'affiliate') this.state.user = { role: 'affiliate', data: { name: 'Sarah Broker', id: 'a1' } };
+                if (role === 'client') { this.state.user = { role: 'client', data: this.state.db.clients[0] }; this.state.pendingDocs = this.state.db.documents.filter(d => d.target === 'client' || d.target === 'both'); }
+                
+                document.getElementById('portal-user-name').innerText = this.state.user.data.name;
+                document.getElementById('portal-avatar-initial').innerText = this.state.user.data.name.charAt(0);
+                document.getElementById('portal-user-role').innerText = role;
+                this.navigateTo('portal');
+            },
+            logout() { this.state.user = null; this.state.pendingDocs = []; this.state.registrationSuccess = null; this.state.authRegTab = 'client'; this.navigateTo('landing'); },
+            registerUser(e, type) {
+                e.preventDefault();
+                const form = e.target;
+                const fName = form.querySelector('[placeholder="First Name"]')?.value || form.querySelector('[placeholder="Company / Brokerage Name"]')?.value || 'User';
+                const email = form.querySelector('[placeholder="Email"]')?.value || 'user@example.com';
+                const phone = form.querySelector('[placeholder="Phone"]')?.value || '555-0000';
+                
+                this.state.db.leads.unshift({ id: 'L' + Date.now(), type: type, name: fName, email: email, phone: phone, status: 'New', timestamp: new Date().toISOString() });
+                this.state.registrationSuccess = type;
+                this.renderAuth();
+            },
+
+            // Actions
+            updateLeadStatus(id, status) { const lead = this.state.db.leads.find(l => l.id === id); if(lead) lead.status = status; this.renderPortalContent(); },
+            acknowledgeDoc(docId) { this.state.pendingDocs = this.state.pendingDocs.filter(d => d.id !== docId); this.renderPortalContent(); },
+            toggleMilestone(clientId, index) {
+                const client = this.state.db.clients.find(c => c.id === clientId);
+                client.milestones[index].done = !client.milestones[index].done;
+                client.progress = Math.round((client.milestones.filter(m => m.done).length / client.milestones.length) * 100);
+                if(client.milestones[index].done) alert(`SYSTEM: Automated Status Email sent to ${client.name}.`);
+                this.renderPortalContent();
+            },
+            saveCms(e) {
+                e.preventDefault();
+                document.getElementById('cms-hero-headline').innerHTML = document.getElementById('cms-input-head').value + `<br> Guaranteed Or You Pay Nothing.`; 
+                document.getElementById('cms-hero-sub').innerHTML = document.getElementById('cms-input-sub').value;
+                alert("CMS Updated. Changes are live on the landing page.");
+            },
+            toggleSetting(k) { this.state.settings[k] = !this.state.settings[k]; this.renderPortalContent(); },
+
+            // Render Views
+            renderSidebar() {
+                const nav = document.getElementById('portal-nav-menu');
+                const role = this.state.user.role;
+                const active = this.state.activeTab;
+                const makeBtn = (id, icon, text) => `<button onclick="app.switchTab('${id}')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-medium ${active === id ? 'bg-[#3b82f6]/10 text-[#3b82f6] border border-[#3b82f6]/20' : 'text-gray-400 hover:text-white hover:bg-white/5'}"><i class="${icon} w-5 text-center"></i> <span>${text}</span></button>`;
+                
+                let html = `<div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-2 px-2 mt-4">Menu</div>` + makeBtn('dashboard', 'fa-solid fa-chart-line', 'Dashboard');
+                if (role === 'admin') {
+                    html += `<div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-2 px-2 mt-6">Internal CRM</div>` + makeBtn('leads', 'fa-solid fa-users-viewfinder', 'Lead Tracking CRM');
+                    html += `<div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-2 px-2 mt-6">Internal CMS</div>` + makeBtn('cms', 'fa-solid fa-pen-to-square', 'Landing Page Editor') + makeBtn('kb', 'fa-solid fa-brain', 'AI Knowledge Base') + makeBtn('settings', 'fa-solid fa-sliders', 'System Settings');
+                } else if (role === 'affiliate' || role === 'client') {
+                    html += `<div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-2 px-2 mt-6">Resources</div>` + makeBtn('legal', 'fa-solid fa-scale-balanced', 'Legal Agreements');
+                }
+                nav.innerHTML = html;
+            },
+
+            renderAuth() {
+                const container = document.getElementById('portal-content');
+                const regTab = this.state.authRegTab;
+                const successState = this.state.registrationSuccess;
+                
+                let rightPanelHTML = '';
+                if (successState) {
+                    rightPanelHTML = `
+                        <div class="glass p-8 rounded-2xl border border-green-500/30 shadow-[0_0_30px_rgba(74,222,128,0.2)] text-center h-full flex flex-col justify-center items-center">
+                            <div class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mb-6 animate-pulse"><i class="fa-solid fa-check text-4xl text-green-400"></i></div>
+                            <h2 class="text-3xl font-bold mb-4 text-white">Registration Complete!</h2>
+                            <p class="text-gray-300 mb-8">${successState === 'client' ? "You’re on your way! Your registration is complete. A specialist will reach out within 24 hours." : "Welcome to the Inner Circle. Your Affiliate account is active. An account executive will follow up within 24 hours."}</p>
+                            <button onclick="app.login('${successState}')" class="bg-brand-lightBlue text-white font-bold rounded-lg px-8 py-3 hover:bg-blue-600 shadow-glow-blue">Proceed to Dashboard</button>
+                        </div>
+                    `;
+                } else {
+                    rightPanelHTML = `
+                        <div class="glass p-8 rounded-2xl border border-brand-gold/20 shadow-glow-gold relative">
+                            <div class="flex justify-between items-end mb-6">
+                                <div><h2 class="text-2xl font-bold text-brand-gold">New Registration</h2><p class="text-gray-400 text-sm"><i class="fa-solid fa-lock text-xs mr-1 text-green-400"></i> 256-bit Encrypted Setup</p></div>
+                                <div class="flex bg-black/50 p-1 rounded-lg border border-white/10">
+                                    <button onclick="app.state.authRegTab='client'; app.renderAuth();" class="px-3 py-1 text-xs font-bold rounded ${regTab === 'client' ? 'bg-brand-lightBlue text-white' : 'text-gray-400'}">Client</button>
+                                    <button onclick="app.state.authRegTab='affiliate'; app.renderAuth();" class="px-3 py-1 text-xs font-bold rounded ${regTab === 'affiliate' ? 'bg-brand-lightBlue text-white' : 'text-gray-400'}">Affiliate</button>
+                                </div>
+                            </div>
+                            <form class="space-y-4" onsubmit="app.registerUser(event, '${regTab}')">
+                                ${regTab === 'client' ? `
+                                    <div class="grid grid-cols-2 gap-4"><input required type="text" placeholder="First Name" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white focus:border-brand-gold outline-none"><input required type="text" placeholder="Last Name" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"></div>
+                                    <div class="grid grid-cols-2 gap-4"><input required type="email" placeholder="Email" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"><input required type="tel" placeholder="Phone" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"></div>
+                                    <input required type="text" placeholder="Full Home Address" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white focus:border-brand-gold outline-none">
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div><label class="text-xs text-gray-400 mb-1 block">Date of Birth</label><input required type="date" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-gray-300 focus:border-brand-gold outline-none"></div>
+                                        <div><label class="text-xs text-gray-400 mb-1 block">Social Security #</label><input required type="password" placeholder="XXX-XX-XXXX" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white focus:border-brand-gold outline-none font-mono tracking-widest"></div>
+                                    </div>
+                                    <select required class="w-full bg-[#1e40af]/20 border border-brand-lightBlue/50 rounded-lg px-4 py-2 text-sm text-white">
+                                        <option value="" disabled selected>Mandatory: Select Referral Partner...</option>
+                                        ${this.state.db.affiliates.map(a => `<option value="${a.id}">${a.name}</option>`).join('')}
+                                    </select>
+                                    <div class="bg-black/30 p-3 rounded-lg space-y-2 mt-4"><label class="flex gap-2"><input required type="checkbox" class="mt-1 accent-brand-gold"><span class="text-xs text-gray-400">I accept Terms & Power of Attorney.</span></label><label class="flex gap-2"><input required type="checkbox" class="mt-1 accent-brand-gold"><span class="text-xs text-gray-400">I acknowledge actions against advice forfeit refund.</span></label></div>
+                                ` : `
+                                    <input required type="text" placeholder="Company / Brokerage Name" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none">
+                                    <div class="grid grid-cols-2 gap-4"><input required type="text" placeholder="First Name" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"><input required type="text" placeholder="Last Name" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"></div>
+                                    <div class="grid grid-cols-2 gap-4"><input required type="email" placeholder="Email" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"><input required type="tel" placeholder="Phone" class="bg-black/50 border border-white/10 rounded-lg px-4 py-2 text-sm text-white outline-none"></div>
+                                    <div class="bg-black/30 p-3 rounded-lg mt-4"><label class="flex gap-2"><input required type="checkbox" class="mt-1 accent-brand-gold"><span class="text-xs text-gray-400">Accept Affiliate NDA & Terms.</span></label></div>
+                                `}
+                                <button type="submit" class="w-full bg-brand-gold text-black font-bold rounded-lg px-4 py-3 hover:bg-yellow-500 shadow-glow-gold">Complete Registration</button>
+                            </form>
+                        </div>
+                    `;
+                }
+
+                container.innerHTML = `
+                    <div class="w-full max-w-5xl mx-auto grid md:grid-cols-2 gap-8 animate-[fade-in_0.5s_ease-out]">
+                        <div class="glass-darker p-8 rounded-2xl border border-white/10 shadow-2xl h-fit">
+                            <h2 class="text-3xl font-bold mb-2">Welcome Back</h2><p class="text-gray-400 mb-8 text-sm">Access secure dashboard.</p>
+                            <div class="space-y-4">
+                                <input type="email" placeholder="Email" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-3 text-white"><input type="password" placeholder="Password" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-3 text-white">
+                                <button onclick="app.login('client')" class="w-full bg-brand-lightBlue text-white font-bold rounded-lg px-4 py-3 shadow-glow-blue mt-2">Sign In Client</button>
+                                <button onclick="app.login('affiliate')" class="w-full bg-transparent border border-white/20 text-white font-bold rounded-lg px-4 py-3 hover:bg-white/5 mt-2">Sign In Affiliate</button>
+                            </div>
+                            <div class="mt-8 pt-6 border-t border-white/10"><p class="text-xs text-gray-500 uppercase tracking-widest font-bold mb-3">Admin Access</p><button onclick="app.login('admin')" class="w-full bg-white text-black font-bold rounded-lg px-4 py-3 flex items-center justify-center gap-2"><i class="fa-brands fa-google text-red-500"></i> SSO via @iqcapitalgroup.com</button></div>
+                        </div>
+                        ${rightPanelHTML}
+                    </div>
+                `;
+            },
+
+            renderPortalContent() {
+                const container = document.getElementById('portal-content');
+                const user = this.state.user;
+                const tab = this.state.activeTab;
+
+                // Document Acknowledgment Screen
+                if (this.state.pendingDocs.length > 0) {
+                    const doc = this.state.pendingDocs[0];
+                    container.innerHTML = `
+                        <div class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-6">
+                            <div class="glass p-10 rounded-2xl max-w-lg w-full text-center border border-red-500/50">
+                                <i class="fa-solid fa-file-signature text-5xl text-red-400 mb-4"></i>
+                                <h2 class="text-2xl font-bold mb-2">Action Required</h2><p class="text-gray-400 mb-6">Acknowledge mandatory document to proceed.</p>
+                                <div class="bg-white/5 p-4 rounded-lg mb-8 text-left"><p class="text-lg text-white"><i class="fa-regular fa-file-pdf text-red-400 mr-2"></i> ${doc.title}</p></div>
+                                <button onclick="app.acknowledgeDoc(${doc.id})" class="w-full bg-brand-lightBlue text-white font-bold rounded-lg py-4 shadow-glow-blue"><i class="fa-solid fa-check"></i> I Read & Acknowledge</button>
+                            </div>
+                        </div>
+                    `;
+                    return; 
+                }
+
+                let html = '<div class="w-full max-w-5xl mx-auto animate-[fade-in_0.5s_ease-out]">';
+
+                if (tab === 'dashboard') {
+                    if (user.role === 'admin') {
+                        html += `
+                            <h1 class="text-3xl font-bold mb-1">Admin Operations</h1><p class="text-gray-400 mb-8">Manage client milestones.</p>
+                            <div class="space-y-6">
+                                ${this.state.db.clients.map(c => `
+                                    <div class="glass p-6 rounded-2xl border border-brand-lightBlue/30">
+                                        <div class="flex justify-between items-start mb-4 border-b border-white/10 pb-4">
+                                            <div><h3 class="text-xl font-bold text-white">${c.name}</h3><p class="text-xs text-gray-400">Ref: ${this.state.db.affiliates.find(a=>a.id===c.affiliateId)?.name}</p></div>
+                                            <span class="bg-brand-gold/20 text-brand-gold border border-brand-gold/50 px-3 py-1 rounded text-xs font-bold">Deadline: ${c.timeframeDays} Days</span>
+                                        </div>
+                                        <div class="grid md:grid-cols-2 gap-6">
+                                            <div class="space-y-2">
+                                                ${c.milestones.map((m, i) => `<label class="flex items-center gap-3 p-3 rounded bg-black/20 hover:bg-white/5 cursor-pointer"><input type="checkbox" ${m.done ? 'checked' : ''} onchange="app.toggleMilestone('${c.id}', ${i})" class="w-5 h-5 accent-green-400"><span class="text-sm text-gray-300">${m.label}</span></label>`).join('')}
+                                            </div>
+                                            <div class="bg-black/30 p-4 rounded-xl border border-white/5 h-fit">
+                                                <div class="flex justify-between mb-2"><span class="text-sm text-gray-400">Start Score:</span><span class="font-bold text-white">${c.startScore}</span></div>
+                                                <div class="flex justify-between"><span class="text-sm text-brand-lightBlue">Target Goal:</span><span class="font-bold text-brand-lightBlue">${c.targetScore}</span></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        `;
+                    } 
+                    else if (user.role === 'affiliate') {
+                        const myClients = this.state.db.clients.filter(c => c.affiliateId === user.data.id);
+                        html += `
+                            <h1 class="text-3xl font-bold mb-1">Partner Pipeline</h1><p class="text-gray-400 mb-8"><i class="fa-solid fa-shield-halved text-green-400"></i> RLS Active: Personal Data Hidden.</p>
+                            <div class="glass-darker rounded-2xl border border-white/10 overflow-hidden">
+                                <table class="w-full text-left text-sm">
+                                    <thead class="bg-white/5 border-b border-white/10 text-gray-400 uppercase text-xs"><tr><th class="p-4">Client Name</th><th class="p-4">Contact</th><th class="p-4">Deadline</th><th class="p-4">Progress</th></tr></thead>
+                                    <tbody class="divide-y divide-white/5">
+                                        ${myClients.map(c => `<tr class="hover:bg-white/5"><td class="p-4 font-bold text-white">${c.name}</td><td class="p-4 text-gray-400 text-xs">${c.email}<br>${c.phone}</td><td class="p-4 text-brand-gold">${c.timeframeDays} Days</td><td class="p-4"><div class="flex items-center gap-3"><div class="w-24 bg-black rounded-full h-2"><div class="bg-brand-lightBlue h-full" style="width: ${c.progress}%"></div></div><span class="text-xs text-gray-300 font-bold">${c.progress}%</span></div></td></tr>`).join('')}
+                                    </tbody>
+                                </table>
+                            </div>
+                        `;
+                    }
+                    else if (user.role === 'client') {
+                        const c = user.data;
+                        html += `
+                            <h1 class="text-3xl font-bold mb-1">Your Approval Journey</h1>
+                            <div class="glass rounded-3xl p-8 border border-brand-lightBlue/30 shadow-glow-blue relative mt-8">
+                                <div class="absolute top-0 right-0 p-4 bg-brand-lightBlue/20 rounded-bl-2xl border-b border-l border-brand-lightBlue/30"><p class="text-xs uppercase text-brand-lightBlue font-bold">Deadline</p><p class="text-xl font-black">${c.timeframeDays} Days</p></div>
+                                <div class="flex items-end gap-6 mb-10 mt-4"><div><p class="text-xs text-gray-500 uppercase font-bold">Start</p><p class="text-4xl font-black">${c.startScore}</p></div><i class="fa-solid fa-arrow-right text-gray-600 pb-2"></i><div><p class="text-xs text-brand-gold uppercase font-bold">Target</p><p class="text-4xl font-black text-brand-gold text-glow-gold">${c.targetScore}</p></div></div>
+                                <div class="mb-8"><div class="flex justify-between text-sm font-bold"><span class="text-gray-300">Progress</span><span class="text-brand-lightBlue">${c.progress}%</span></div><div class="w-full bg-black rounded-full h-4"><div class="bg-gradient-to-r from-brand-blue to-cyan-400 h-full relative" style="width: ${c.progress}%"></div></div></div>
+                                <div class="space-y-4">
+                                    ${c.milestones.map(m => `<div class="flex items-center gap-4 p-4 rounded-xl ${m.done ? 'bg-green-500/10' : 'bg-black/30 border border-white/5'}"><div class="w-8 h-8 rounded-full flex justify-center items-center ${m.done ? 'bg-green-400 text-black' : 'bg-white/10 text-gray-600'}">${m.done ? '<i class="fa-solid fa-check"></i>' : '<i class="fa-solid fa-hourglass-half text-xs"></i>'}</div><span class="${m.done ? 'text-white' : 'text-gray-500'}">${m.label}</span></div>`).join('')}
+                                </div>
+                            </div>
+                        `;
+                    }
+                }
+
+                // --- TAB: LEADS CRM ---
+                else if (tab === 'leads' && user.role === 'admin') {
+                    html += `
+                        <h1 class="text-3xl font-bold mb-1">Lead Tracking CRM</h1><p class="text-gray-400 mb-8">Manage registrations & enforce 24h guarantee.</p>
+                        <div class="glass-darker rounded-2xl border border-white/10 overflow-hidden">
+                            <table class="w-full text-left text-sm">
+                                <thead class="bg-white/5 border-b border-white/10 text-gray-400 uppercase text-xs"><tr><th class="p-4">Lead Info</th><th class="p-4">Contact</th><th class="p-4">Registration</th><th class="p-4">Status</th></tr></thead>
+                                <tbody class="divide-y divide-white/5">
+                                    ${this.state.db.leads.map(lead => {
+                                        const isOverdue = lead.status === 'New' && ((Date.now() - new Date(lead.timestamp).getTime()) / 3600000) > 24;
+                                        return `
+                                        <tr class="hover:bg-white/5 ${isOverdue ? 'bg-red-500/10' : ''}">
+                                            <td class="p-4"><p class="font-bold text-white">${lead.name}</p><span class="text-[10px] uppercase font-bold border border-white/10 rounded px-2 mt-1 inline-block ${lead.type === 'client' ? 'text-brand-lightBlue' : 'text-brand-gold'}">${lead.type}</span></td>
+                                            <td class="p-4 text-gray-400 text-xs">${lead.email}<br>${lead.phone}</td>
+                                            <td class="p-4 text-gray-400 text-xs">${new Date(lead.timestamp).toLocaleString()}${isOverdue ? '<br><span class="text-red-400 font-bold animate-pulse mt-1 inline-block"><i class="fa-solid fa-triangle-exclamation"></i> Action Required (24h+)</span>' : ''}</td>
+                                            <td class="p-4">
+                                                <select onchange="app.updateLeadStatus('${lead.id}', this.value)" class="bg-black/50 border rounded-lg px-3 py-1.5 text-sm font-bold focus:outline-none ${lead.status === 'New' ? 'border-brand-lightBlue text-brand-lightBlue' : lead.status === 'Contacted' ? 'border-brand-gold text-brand-gold' : 'border-green-400 text-green-400'}">
+                                                    <option value="New" ${lead.status === 'New' ? 'selected' : ''}>New</option>
+                                                    <option value="Contacted" ${lead.status === 'Contacted' ? 'selected' : ''}>Contacted</option>
+                                                    <option value="Onboarded" ${lead.status === 'Onboarded' ? 'selected' : ''}>Onboarded</option>
+                                                </select>
+                                            </td>
+                                        </tr>`;
+                                    }).join('')}
+                                </tbody>
+                            </table>
+                        </div>
+                    `;
+                }
+
+                // --- TAB: CMS & KB & SETTINGS (Condensed) ---
+                else if (tab === 'cms' && user.role === 'admin') {
+                    html += `
+                        <h1 class="text-3xl font-bold mb-8">Headless CMS Editor</h1>
+                        <form onsubmit="app.saveCms(event)" class="glass-darker p-8 rounded-2xl border border-white/10 space-y-6">
+                            <div><label class="text-sm font-bold block mb-2">Hero Headline</label><textarea id="cms-input-head" class="w-full bg-black/50 border border-white/20 rounded-lg p-4 text-white">Get Approved for Your Dream Purchase,</textarea></div>
+                            <div><label class="text-sm font-bold block mb-2">Hero Sub-headline</label><textarea id="cms-input-sub" rows="3" class="w-full bg-black/50 border border-white/20 rounded-lg p-4 text-white">We specialize in turning mortgage denials <span class="inline-block whitespace-nowrap"><span id="type-target" class="text-brand-lightBlue font-semibold">into approvals.</span><span class="animate-pulse text-brand-lightBlue">|</span></span><br class="hidden md:block"> All through a secure 'pay-on-success' framework that keeps your investment safe.</textarea></div>
+                            <button type="submit" class="bg-brand-lightBlue text-white font-bold px-6 py-3 rounded-lg shadow-glow-blue">Publish Changes</button>
+                        </form>
+                    `;
+                }
+                else if (tab === 'kb' && user.role === 'admin') {
+                    html += `
+                        <h1 class="text-3xl font-bold mb-8">AI Knowledge Base & Docs</h1>
+                        <div class="glass p-6 rounded-2xl border border-brand-gold/30 mb-8"><h3 class="font-bold text-brand-gold mb-4">Active RAG Sources</h3>
+                        ${this.state.db.knowledgeBase.map(d => `<div class="bg-black/40 border border-white/5 p-3 rounded flex justify-between mb-2"><span class="text-sm font-medium"><i class="fa-solid fa-file-pdf text-red-400 mr-2"></i>${d.title}</span></div>`).join('')}</div>
+                    `;
+                }
+                else if (tab === 'settings' && user.role === 'admin') {
+                    html += `
+                        <h1 class="text-3xl font-bold mb-8">System Settings</h1>
+                        <div class="glass-darker p-8 rounded-2xl border border-white/10 max-w-2xl">
+                            <div class="flex justify-between py-4 border-b border-white/5"><div><p class="font-medium">Enable Affiliate Welcome Emails</p></div><input type="checkbox" ${this.state.settings.affiliateEmails ? 'checked' : ''} onchange="app.toggleSetting('affiliateEmails')" class="w-5 h-5 accent-brand-lightBlue cursor-pointer"></div>
+                            <div class="flex justify-between py-4"><div><p class="font-medium">Internal Registration Alerts</p></div><input type="checkbox" ${this.state.settings.adminAlerts ? 'checked' : ''} onchange="app.toggleSetting('adminAlerts')" class="w-5 h-5 accent-brand-lightBlue cursor-pointer"></div>
+                        </div>
+                    `;
+                }
+                else if (tab === 'legal') {
+                    html += `
+                        <h1 class="text-3xl font-bold mb-8">Legal & Disclosures</h1>
+                        <div class="glass-darker rounded-2xl border border-white/10 p-8 space-y-6 text-sm text-gray-300">
+                            <div><h3 class="text-white font-bold mb-1">Scope of Service</h3><p>Achievement of agreed result one time.</p></div>
+                            <div><h3 class="text-white font-bold mb-1">Client Conduct</h3><p>Unauthorized actions forfeit refund guarantee.</p></div>
+                            <div><h3 class="text-white font-bold mb-1">Refund Policy</h3><p>Full refund held in escrow if performance is not met.</p></div>
+                        </div>
+                    `;
+                }
+
+                html += '</div>';
+                container.innerHTML = html;
+            }
+        };
+    </script>
+</body>
+</html>
